@@ -1,16 +1,13 @@
-## Hi there 👋
+# !Hola! soy Daniel Coox👋
 
-<!--
-**robertocooxpm24195-oss/robertocooxpm24195-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 sobre mi
+- 🏫 Actualmente estoy estudiando en el Colegio de Estudios y Tecnologicos del Estado de Campeche Plantel Pomuch en la especialidad de programacion.
+- 🌱 Estoy aprendiendo a programar en el lenguaje python y a utilizar la terminal en linux mint.
 
-Here are some ideas to get you started:
+### 🔨🎒 Herramientas en mi mochila 
+- **Sistemas:** linux mint
+- **Control de versiones:** Git y GitHub
+- **Aprendiendo Ahora:** logica de progracion
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+*"Mi trabajo en una sola linea: deprimente"*
